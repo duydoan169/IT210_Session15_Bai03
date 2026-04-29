@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="eb126c50-2d76-4ffb-bdc8-073b2c638f03" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../session09/.idea/session09.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../session10/Session10/Session10.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../temp/demo/src/main/java/com/example/demo/service/ITodoService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/.idea/gradle.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/src/main/java/org/example/hn_ks24_cntt4_doanngocduy3/dto/TaskItemDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/src/main/java/org/example/hn_ks24_cntt4_doanngocduy3/dto/TaskItemDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/src/main/webapp/WEB-INF/views/task-form.html" beforeDir="false" afterPath="$PROJECT_DIR$/../../HN_KS24_CNTT4_DoanNgocDuy-3/src/main/webapp/WEB-INF/views/task-form.html" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "duydoan169"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/duydoan169/-HN-K24-CNTT4_DoanNgocDuy_IT210_BTVN.git",
+    "accountId": "a088faf2-9e82-4c74-9372-a319c3b0f20b"
+  }
+}]]></component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 3
+}]]></component>
+  <component name="ProjectId" id="3D38GtPrr42iwsW3tXYNXINj0xH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2fc7cc6b9a17-intellij.indexing.shared.core-IU-253.30387.90" />
+        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-IU-253.30387.90" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="eb126c50-2d76-4ffb-bdc8-073b2c638f03" name="Changes" comment="" />
+      <created>1777499301939</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1777499301939</updated>
+      <workItem from="1777499304340" duration="105000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
